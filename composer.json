@@ -35,7 +35,7 @@
     "extra": {
         "name": "Default Dashboard",
         "handle": "default-dashboard",
-        "changelogUrl": "https://raw.githubusercontent.com/verbb/default-dashboard/master/CHANGELOG.md",
+        "changelogUrl": "https://raw.githubusercontent.com/verbb/default-dashboard/craft-3/CHANGELOG.md",
         "class": "verbb\\defaultdashboard\\DefaultDashboard"
     }
 }
